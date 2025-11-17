@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Engineer",
+    "department": "Engineering",
+    "salary": "12.000.000 - 20.000.000",
+    "location": "Jakarta",
+    "description": "Responsible for building UI for internal systems."
+  },
+  {
+    "id": 2,
+    "title": "Backend Engineer",
+    "department": "Engineering",
+    "salary": "15.000.000 - 22.000.000",
+    "location": "Bandung",
+    "description": "Develop and maintain REST API and services."
+  }
+]
